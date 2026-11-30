@@ -1,0 +1,5 @@
+text,label
+"Sender: security@example.com
+Receiver: user@example.com
+Subject: Urgent: Verify your account
+Body: Your account has been suspended. Click here immediately to verify your password.",phishing
